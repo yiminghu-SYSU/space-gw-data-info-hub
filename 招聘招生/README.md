@@ -13,6 +13,7 @@
 | 截止日期 | 机构 | 职位 |
 | --- | --- | --- |
 | 2027-01-08 | IFT UAM-CSIC（马德里） | [Severo Ochoa 理论物理博士后（多个）](2027-01-08-ift-madrid-cex2025-postdocs.md) |
+| 2027-01-05（新西兰当地时间） | University of Canterbury | [Elaine P. Snowden 天文学与天体物理博士后 Fellowship](2027-01-05-canterbury-elaine-p-snowden-fellowship.md) |
 | 2027-01-04（推荐信 01-11） | AEI Potsdam / IMPRS | [“Gravity at the Extreme” 全额资助博士生（多个）](2027-01-04-aei-imprs-gravity-at-the-extreme-phd.md) |
 | 2027-01-03 | The University of Texas at Austin / CGP | [数值相对论与引力波博士后（最多 2 名）](2027-01-03-ut-austin-cgp-nr-gw-postdocs.md) |
 | 2026-12-31 | SISSA | [GWSKy 引力波物理博士后（多个）](2026-12-31-sissa-gwsky-postdocs.md) |
