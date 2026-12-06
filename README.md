@@ -16,6 +16,7 @@
 
 | 日期 | 类别 | 内容 |
 | --- | --- | --- |
+| 2026-12-06 | 会议 | [第 17 届 Amaldi 引力波会议（德国格尔利茨）](会议/2027-06-21-amaldi-17-gravitational-waves.md) |
 | 2026-12-06 | 会议 | [GGI：Synergies for Black-Hole Binaries](会议/2027-05-10-ggi-synergies-black-hole-binaries.md) |
 | 2026-12-06 | 招聘 | [University of Padua：原初黑洞与引力波博士后意向征集](招聘招生/2027-01-10-padua-primordial-black-holes-postdoc.md) |
 | 2026-12-06 | 招聘 | [University of Nottingham：基础物理与强引力博士后](招聘招生/2027-01-05-nottingham-fundamental-physics-strong-gravity-postdoc.md) |

@@ -15,6 +15,7 @@
 | --- | --- | --- | --- | --- |
 | 2027-07-19 至 2027-07-23 | ICERM，Brown University，USA | [Simulating Extreme Spacetimes with SpEC and SpECTRE II](2027-07-19-spec-spectre-extreme-spacetimes-ii.md) | — | 申请截止 2027-02-28 |
 | 2027-07-05 至 2027-07-30 | 法国 Les Houches | [2027 MaNiTou 引力波暑期学校](2027-07-05-manitou-les-houches-gw-summer-school.md) | — | 待公布 |
+| 2027-06-21 至 2027-06-26 | 德国格尔利茨，DZA 主办 | [第 17 届 Amaldi 引力波会议](2027-06-21-amaldi-17-gravitational-waves.md) | 待公布 | 待公布 |
 | 2027-06-21 至 2027-06-25 | 哥本哈根，Niels Bohr Institute | [School on Gravity: from commotion to locomotion](2027-06-21-nbi-school-on-gravity.md) | — | 申请截止 2027-02-01 |
 | 2027-05-10 至 2027-06-18（会议 05-31 至 06-04） | 意大利佛罗伦萨，GGI | [Synergies for Black-Hole Binaries](2027-05-10-ggi-synergies-black-hole-binaries.md) | — | 专题周与会议申请均于 2027-01-31 截止 |
 | 2027-05 至 2027-09-30 | NBI / AEI | [Center of Gravity：引力物理短期科研交流资助（STSM）](2026-11-30-center-of-gravity-stsm-exchange.md) | — | 申请截止 2026-11-30 |
