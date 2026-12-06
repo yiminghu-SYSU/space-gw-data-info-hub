@@ -16,6 +16,7 @@
 
 | 日期 | 类别 | 内容 |
 | --- | --- | --- |
+| 2026-12-06 | 招聘 | [University of Nottingham：基础物理与强引力博士后](招聘招生/2027-01-05-nottingham-fundamental-physics-strong-gravity-postdoc.md) |
 | 2026-12-01 | 招聘 | [University of Canterbury：Elaine P. Snowden 天文学与天体物理博士后 Fellowship](招聘招生/2027-01-05-canterbury-elaine-p-snowden-fellowship.md) |
 | 2026-12-01 | 招聘 | [IFT Madrid：Severo Ochoa 理论物理博士后（多个）](招聘招生/2027-01-08-ift-madrid-cex2025-postdocs.md) |
 | 2026-11-30 | 招聘 | [ETH Zurich｜LISA 空间任务软件工程师](招聘招生/2026-12-30-eth-zurich-lisa-software-engineer.md) |
