@@ -16,6 +16,7 @@
 | 2027-07-19 至 2027-07-23 | ICERM，Brown University，USA | [Simulating Extreme Spacetimes with SpEC and SpECTRE II](2027-07-19-spec-spectre-extreme-spacetimes-ii.md) | — | 申请截止 2027-02-28 |
 | 2027-07-05 至 2027-07-30 | 法国 Les Houches | [2027 MaNiTou 引力波暑期学校](2027-07-05-manitou-les-houches-gw-summer-school.md) | — | 待公布 |
 | 2027-06-21 至 2027-06-25 | 哥本哈根，Niels Bohr Institute | [School on Gravity: from commotion to locomotion](2027-06-21-nbi-school-on-gravity.md) | — | 申请截止 2027-02-01 |
+| 2027-05-10 至 2027-06-18（会议 05-31 至 06-04） | 意大利佛罗伦萨，GGI | [Synergies for Black-Hole Binaries](2027-05-10-ggi-synergies-black-hole-binaries.md) | — | 专题周与会议申请均于 2027-01-31 截止 |
 | 2027-05 至 2027-09-30 | NBI / AEI | [Center of Gravity：引力物理短期科研交流资助（STSM）](2026-11-30-center-of-gravity-stsm-exchange.md) | — | 申请截止 2026-11-30 |
 | 2027-04-26 至 2027-04-30 | 西班牙 Benalmádena | [Massive Black Holes in the First Billion Years II](2027-04-26-massive-black-holes-first-billion-years-ii.md) | 2026-11-06 | 待公布 |
 | 2027-03-14 至 2027-03-21 | 意大利 La Thuile | [Rencontres de Moriond 2027：Gravitation](2027-03-14-moriond-gravitation.md) | 2027-01-19 | 2027-01-17 |
