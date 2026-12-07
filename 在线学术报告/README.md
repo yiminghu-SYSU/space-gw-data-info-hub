@@ -16,7 +16,7 @@
 | 日期 | 报告人 | 题目 | 状态 |
 | --- | --- | --- | --- |
 | 2026-12-14 | 严建祺（中山大学） | [AI4Astro: 面向天文学的人工智能数据分析方法](2026-12-14-yan-jianqi-ai4astro-data-analysis.md) | 已确认 |
-| 2026-11-30 | 熊炜（华南理工大学） | [Beyond Vacuum EMRIs: Energy Transfer and Conservative Effects from Collisionless Dark Matter](2026-11-30-xiong-wei-emri-collisionless-dark-matter.md) | 已确认 |
+| 2026-11-30 | 熊炜（华南理工大学） | [EMRIs Energy Transfer and Conservative Effects from Collisionless Dark Matter](2026-11-30-xiong-wei-emri-collisionless-dark-matter.md) | 已确认 |
 | 2026-11-23 | 李知圆（西南交通大学） | [各向异性随机背景的数据处理](2026-11-23-li-zhiyuan-anisotropic-sgwb-analysis.md) | 已确认 |
 | 2026-11-09 | 王盼盼（重庆大学） | [空间引力波探测数据仿真与预处理研究](2026-11-09-wang-panpan-data-simulation-preprocessing.md) | 已确认 |
 | 2026-11-02 | 陈然（意大利国际高等研究院） | [Imprints of Binary Evolution on Stochastic Gravitational-Wave Backgrounds](2026-11-02-chen-ran-binary-evolution-sgwb.md) | 已确认 |
