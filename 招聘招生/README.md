@@ -12,6 +12,7 @@
 
 | 截止日期 | 机构 | 职位 |
 | --- | --- | --- |
+| 2027-01-15 15:00（CET） | Gran Sasso Science Institute | [CERCO-GEMME、ET-STAR 与 ACME 博士后招聘（3 名）](2027-01-15-gssi-cerco-gemme-et-star-acme-postdocs.md) |
 | 2027-01-10（意向） | University of Padua | [原初黑洞与引力波博士后意向征集](2027-01-10-padua-primordial-black-holes-postdoc.md) |
 | 2027-01-08 | IFT UAM-CSIC（马德里） | [Severo Ochoa 理论物理博士后（多个）](2027-01-08-ift-madrid-cex2025-postdocs.md) |
 | 2027-01-05（新西兰当地时间） | University of Canterbury | [Elaine P. Snowden 天文学与天体物理博士后 Fellowship](2027-01-05-canterbury-elaine-p-snowden-fellowship.md) |

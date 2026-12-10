@@ -16,6 +16,7 @@
 
 | 日期 | 类别 | 内容 |
 | --- | --- | --- |
+| 2026-12-10 | 招聘 | [GSSI：CERCO-GEMME、ET-STAR 与 ACME 博士后招聘（3 名）](招聘招生/2027-01-15-gssi-cerco-gemme-et-star-acme-postdocs.md) |
 | 2026-12-07 | 在线学术报告 | [严建祺：AI4Astro: 面向天文学的人工智能数据分析方法](在线学术报告/2026-12-14-yan-jianqi-ai4astro-data-analysis.md) |
 | 2026-12-06 | 会议 | [第 17 届 Amaldi 引力波会议（德国格尔利茨）](会议/2027-06-21-amaldi-17-gravitational-waves.md) |
 | 2026-12-06 | 会议 | [GGI：Synergies for Black-Hole Binaries](会议/2027-05-10-ggi-synergies-black-hole-binaries.md) |
