@@ -15,7 +15,7 @@
 ## 报告安排
 | 日期 | 报告人 | 题目 | 状态 |
 | --- | --- | --- | --- |
-| 2026-12-21 | 阴煜程（加州理工） | [Ringdown and Late-Time Tails from Generic Inspiral-Transition-to-Plunge into Kerr Black Holes](2026-12-21-yin-yucheng-itp-ringdown-tails.md) | 已确认 |
+| 2026-12-21 | 阴煜程（加州理工） | [Ringdown and Late-Time Tails from Generic Inspiral-Transition-to-Plunge](2026-12-21-yin-yucheng-itp-ringdown-tails.md) | 已确认 |
 | 2026-12-14 | 占汤超（中山大学） | [天琴大质量双黑洞端到端搜索管线](2026-12-14-zhan-tangchao-MBHB-pipeline.md) | 已确认 |
 | 2026-12-07 | 严建祺（中山大学） | [AI4Astro: 面向天文学的人工智能数据分析方法](2026-12-14-yan-jianqi-ai4astro-data-analysis.md) | 已确认 |
 | 2026-11-30 | 熊炜（华南理工大学） | [EMRIs Energy Transfer and Conservative Effects from Collisionless Dark Matter](2026-11-30-xiong-wei-emri-collisionless-dark-matter.md) | 已确认 |
