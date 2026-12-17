@@ -16,6 +16,7 @@
 
 | 日期 | 类别 | 内容 |
 | --- | --- | --- |
+| 2026-12-17 | 招聘 | [University of Pisa：ET-STAR 宇宙学与引力波博士后意向征集](招聘招生/2026-12-21-pisa-et-star-postdoc.md) |
 | 2026-12-16 | 在线学术报告 | [阴煜程：Ringdown and Late-Time Tails from Generic Inspiral-Transition-to-Plunge into Kerr Black Holes](在线学术报告/2026-12-21-yin-yucheng-itp-ringdown-tails.md) |
 | 2026-12-14 | 教职 | [University of Liège：极端密度天体物理与多信使天文学教职](招聘招生/2027-01-09-uliege-extreme-density-astrophysics-faculty.md) |
 | 2026-12-14 | 在线学术报告 | [占汤超：天琴大质量双黑洞端到端搜索管线](在线学术报告/2026-12-14-zhan-tangchao-MBHB-pipeline.md) |
