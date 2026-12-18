@@ -12,6 +12,7 @@
 
 | 截止日期 | 机构 | 职位 |
 | --- | --- | --- |
+| 2027-01-24 | Radboud University | [大质量双星演化与引力波天体物理博士后](2027-01-24-radboud-massive-binary-gw-astrophysics-postdoc.md) |
 | 2027-01-15 15:00（CET） | Gran Sasso Science Institute | [CERCO-GEMME、ET-STAR 与 ACME 博士后招聘（3 名）](2027-01-15-gssi-cerco-gemme-et-star-acme-postdocs.md) |
 | 2027-01-10（意向） | University of Padua | [原初黑洞与引力波博士后意向征集](2027-01-10-padua-primordial-black-holes-postdoc.md) |
 | 2027-01-09 23:59（CET） | University of Liège | [极端密度天体物理与多信使天文学教职](2027-01-09-uliege-extreme-density-astrophysics-faculty.md) |
