@@ -16,6 +16,7 @@
 
 | 日期 | 类别 | 内容 |
 | --- | --- | --- |
+| 2026-12-22 | 会议 | [第二届 ET 青年研究人员科学研讨会（阿姆斯特丹）](会议/2027-02-15-et-science-workshop-early-career-researchers.md) |
 | 2026-12-19 | 招聘 | [ESA：LISA 科学运行科学家（ESAC）](招聘招生/2027-01-10-esa-lisa-science-operations-scientist.md) |
 | 2026-12-18 | 招聘 | [Radboud University：大质量双星演化与引力波天体物理博士后](招聘招生/2027-01-24-radboud-massive-binary-gw-astrophysics-postdoc.md) |
 | 2026-12-17 | 招聘 | [University of Pisa：ET-STAR 宇宙学与引力波博士后意向征集](招聘招生/2026-12-21-pisa-et-star-postdoc.md) |
